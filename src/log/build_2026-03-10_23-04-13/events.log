@@ -1,0 +1,283 @@
+[0.000000] (-) TimerEvent: {}
+[0.000809] (renwu1) JobQueued: {'identifier': 'renwu1', 'dependencies': OrderedDict()}
+[0.001017] (renwu1) JobStarted: {'identifier': 'renwu1'}
+[0.006436] (renwu1) JobProgress: {'identifier': 'renwu1', 'progress': 'cmake'}
+[0.007090] (renwu1) Command: {'cmd': ['/usr/bin/cmake', '/home/abctfd/r2_ws/src/renwu1', '-DCMAKE_INSTALL_PREFIX=/home/abctfd/r2_ws/src/install/renwu1'], 'cwd': '/home/abctfd/r2_ws/src/build/renwu1', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'LANGUAGE': 'zh_CN:zh:en_US:en', 'USER': 'abctfd', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/abctfd', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/abctfd', 'TERM_PROGRAM_VERSION': '1.106.3', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'zh_CN.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '2752', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'https_proxy': 'http://127.0.0.1:7897/', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'abctfd', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': ':/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abctfd', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/abctfd/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/abctfd-Legion-R9000P-ADR10:@/tmp/.ICE-unix/2155,unix/abctfd-Legion-R9000P-ADR10:/tmp/.ICE-unix/2155', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8f0eea02_7fb6_4dfa_b4a4_5f6a22b1b581', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-4fbb32a1ce.sock', 'GNOME_TERMINAL_SERVICE': ':1.237', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/abctfd/anaconda3/bin/python', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/abctfd/r2_ws/src/build/renwu1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/abctfd/anaconda3/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.056330] (renwu1) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.099841] (-) TimerEvent: {}
+[0.103910] (renwu1) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.119379] (renwu1) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.195928] (renwu1) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.199925] (-) TimerEvent: {}
+[0.202881] (renwu1) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.203089] (renwu1) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.203400] (renwu1) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.211936] (renwu1) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.295284] (renwu1) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.300029] (-) TimerEvent: {}
+[0.302953] (renwu1) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.303235] (renwu1) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.303597] (renwu1) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.306026] (renwu1) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.400135] (-) TimerEvent: {}
+[0.429658] (renwu1) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.500263] (-) TimerEvent: {}
+[0.506243] (renwu1) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.530065] (renwu1) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.537510] (renwu1) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.546343] (renwu1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.556185] (renwu1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600346] (-) TimerEvent: {}
+[0.607497] (renwu1) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.609695] (renwu1) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.674893] (renwu1) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[0.688792] (renwu1) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[0.700436] (-) TimerEvent: {}
+[0.705271] (renwu1) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.761048] (renwu1) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[0.768629] (renwu1) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[0.800502] (-) TimerEvent: {}
+[0.900699] (-) TimerEvent: {}
+[1.000915] (-) TimerEvent: {}
+[1.101158] (-) TimerEvent: {}
+[1.128255] (renwu1) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[1.201253] (-) TimerEvent: {}
+[1.301487] (-) TimerEvent: {}
+[1.401713] (-) TimerEvent: {}
+[1.501943] (-) TimerEvent: {}
+[1.571092] (renwu1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.602034] (-) TimerEvent: {}
+[1.702231] (-) TimerEvent: {}
+[1.747544] (renwu1) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.749127] (renwu1) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[1.802318] (-) TimerEvent: {}
+[1.835028] (renwu1) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[1.902413] (-) TimerEvent: {}
+[2.002676] (-) TimerEvent: {}
+[2.102911] (-) TimerEvent: {}
+[2.119295] (renwu1) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[2.139882] (renwu1) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.151854] (renwu1) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.152094] (renwu1) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.152153] (renwu1) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.152620] (renwu1) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.153456] (renwu1) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.153523] (renwu1) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.153827] (renwu1) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.155594] (renwu1) StdoutLine: {'line': b'-- Configuring done (2.1s)\n'}
+[2.175945] (renwu1) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.182615] (renwu1) StdoutLine: {'line': b'-- Build files have been written to: /home/abctfd/r2_ws/src/build/renwu1\n'}
+[2.191812] (renwu1) CommandEnded: {'returncode': 0}
+[2.192207] (renwu1) JobProgress: {'identifier': 'renwu1', 'progress': 'build'}
+[2.192679] (renwu1) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/abctfd/r2_ws/src/build/renwu1', '--', '-j32', '-l32'], 'cwd': '/home/abctfd/r2_ws/src/build/renwu1', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'LANGUAGE': 'zh_CN:zh:en_US:en', 'USER': 'abctfd', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/abctfd', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/abctfd', 'TERM_PROGRAM_VERSION': '1.106.3', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'zh_CN.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '2752', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'https_proxy': 'http://127.0.0.1:7897/', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'abctfd', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': ':/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abctfd', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/abctfd/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/abctfd-Legion-R9000P-ADR10:@/tmp/.ICE-unix/2155,unix/abctfd-Legion-R9000P-ADR10:/tmp/.ICE-unix/2155', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8f0eea02_7fb6_4dfa_b4a4_5f6a22b1b581', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-4fbb32a1ce.sock', 'GNOME_TERMINAL_SERVICE': ':1.237', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/abctfd/anaconda3/bin/python', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/abctfd/r2_ws/src/build/renwu1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/abctfd/anaconda3/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[2.202989] (-) TimerEvent: {}
+[2.229834] (renwu1) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[2.234615] (renwu1) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_renwu1\n'}
+[2.303085] (-) TimerEvent: {}
+[2.330271] (renwu1) StdoutLine: {'line': b'[  2%] Built target renwu1__rosidl_generator_type_description\n'}
+[2.336971] (renwu1) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[2.344755] (renwu1) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[2.350886] (renwu1) StdoutLine: {'line': b'running egg_info\n'}
+[2.351357] (renwu1) StdoutLine: {'line': b'creating renwu1.egg-info\n'}
+[2.360156] (renwu1) StdoutLine: {'line': b'writing renwu1.egg-info/PKG-INFO\n'}
+[2.360264] (renwu1) StdoutLine: {'line': b'writing dependency_links to renwu1.egg-info/dependency_links.txt\n'}
+[2.360359] (renwu1) StdoutLine: {'line': b'writing top-level names to renwu1.egg-info/top_level.txt\n'}
+[2.360427] (renwu1) StdoutLine: {'line': b"writing manifest file 'renwu1.egg-info/SOURCES.txt'\n"}
+[2.386804] (renwu1) StdoutLine: {'line': b"reading manifest file 'renwu1.egg-info/SOURCES.txt'\n"}
+[2.387067] (renwu1) StdoutLine: {'line': b"writing manifest file 'renwu1.egg-info/SOURCES.txt'\n"}
+[2.403173] (-) TimerEvent: {}
+[2.404060] (renwu1) StdoutLine: {'line': b'[  8%] Built target ament_cmake_python_build_renwu1_egg\n'}
+[2.469138] (renwu1) StdoutLine: {'line': b'[  8%] Built target renwu1__cpp\n'}
+[2.478767] (renwu1) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__description.c.o\x1b[0m\n'}
+[2.479096] (renwu1) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__functions.c.o\x1b[0m\n'}
+[2.479156] (renwu1) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__type_support.c.o\x1b[0m\n'}
+[2.503278] (-) TimerEvent: {}
+[2.508178] (renwu1) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library librenwu1__rosidl_generator_c.so\x1b[0m\n'}
+[2.533066] (renwu1) StdoutLine: {'line': b'[ 20%] Built target renwu1__rosidl_generator_c\n'}
+[2.540142] (renwu1) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.540326] (renwu1) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.540386] (renwu1) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[2.540449] (renwu1) StdoutLine: {'line': b'[ 32%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[2.540564] (renwu1) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[2.540618] (renwu1) StdoutLine: {'line': b'[ 38%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[2.603395] (-) TimerEvent: {}
+[2.658928] (renwu1) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/renwu1__rosidl_typesupport_c.dir/rosidl_typesupport_c/renwu1/msg/num__type_support.cpp.o\x1b[0m\n'}
+[2.659701] (renwu1) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/renwu1__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/renwu1/msg/num__type_support.cpp.o\x1b[0m\n'}
+[2.669791] (renwu1) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/renwu1__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/renwu1/msg/detail/num__type_support.c.o\x1b[0m\n'}
+[2.672414] (renwu1) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/renwu1__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/renwu1/msg/detail/num__type_support.cpp.o\x1b[0m\n'}
+[2.677819] (renwu1) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/renwu1__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/renwu1/msg/detail/num__type_support_c.cpp.o\x1b[0m\n'}
+[2.679123] (renwu1) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/renwu1__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/renwu1/msg/detail/dds_fastrtps/num__type_support.cpp.o\x1b[0m\n'}
+[2.686998] (renwu1) StdoutLine: {'line': b'[ 58%] \x1b[32m\x1b[1mLinking CXX shared library librenwu1__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.693170] (renwu1) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library librenwu1__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.703487] (-) TimerEvent: {}
+[2.714688] (renwu1) StdoutLine: {'line': b'[ 61%] Built target renwu1__rosidl_typesupport_c\n'}
+[2.715237] (renwu1) StdoutLine: {'line': b'[ 61%] Built target renwu1__rosidl_typesupport_introspection_c\n'}
+[2.803576] (-) TimerEvent: {}
+[2.827939] (renwu1) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library librenwu1__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.837810] (renwu1) StdoutLine: {'line': b'[ 67%] \x1b[32m\x1b[1mLinking CXX shared library librenwu1__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.858151] (renwu1) StdoutLine: {'line': b'[ 67%] Built target renwu1__rosidl_typesupport_cpp\n'}
+[2.866292] (renwu1) StdoutLine: {'line': b'[ 67%] Built target renwu1__rosidl_typesupport_introspection_cpp\n'}
+[2.903657] (-) TimerEvent: {}
+[2.921827] (renwu1) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library librenwu1__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.928288] (renwu1) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking CXX shared library librenwu1__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.954394] (renwu1) StdoutLine: {'line': b'[ 73%] Built target renwu1__rosidl_typesupport_fastrtps_c\n'}
+[2.959161] (renwu1) StdoutLine: {'line': b'[ 73%] Built target renwu1__rosidl_typesupport_fastrtps_cpp\n'}
+[2.972745] (renwu1) StdoutLine: {'line': b'[ 73%] Built target renwu1\n'}
+[2.985953] (renwu1) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[3.003743] (-) TimerEvent: {}
+[3.103901] (-) TimerEvent: {}
+[3.121278] (renwu1) StdoutLine: {'line': b'[ 76%] Built target renwu1__py\n'}
+[3.135063] (renwu1) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding C object CMakeFiles/renwu1__rosidl_generator_py.dir/rosidl_generator_py/renwu1/msg/_num_s.c.o\x1b[0m\n'}
+[3.199626] (renwu1) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking C shared library librenwu1__rosidl_generator_py.so\x1b[0m\n'}
+[3.203987] (-) TimerEvent: {}
+[3.227028] (renwu1) StdoutLine: {'line': b'[ 82%] Built target renwu1__rosidl_generator_py\n'}
+[3.240211] (renwu1) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/renwu1_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/renwu1/_renwu1_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.241302] (renwu1) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/renwu1_s__rosidl_typesupport_c.dir/rosidl_generator_py/renwu1/_renwu1_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.241975] (renwu1) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/renwu1_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/renwu1/_renwu1_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.299377] (renwu1) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/renwu1/renwu1_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[3.299519] (renwu1) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/renwu1/renwu1_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[3.303101] (renwu1) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/renwu1/renwu1_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[3.304064] (-) TimerEvent: {}
+[3.320932] (renwu1) StdoutLine: {'line': b'[100%] Built target renwu1_s__rosidl_typesupport_c\n'}
+[3.321030] (renwu1) StdoutLine: {'line': b'[100%] Built target renwu1_s__rosidl_typesupport_introspection_c\n'}
+[3.324415] (renwu1) StdoutLine: {'line': b'[100%] Built target renwu1_s__rosidl_typesupport_fastrtps_c\n'}
+[3.333094] (renwu1) CommandEnded: {'returncode': 0}
+[3.333620] (renwu1) JobProgress: {'identifier': 'renwu1', 'progress': 'install'}
+[3.339626] (renwu1) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/abctfd/r2_ws/src/build/renwu1'], 'cwd': '/home/abctfd/r2_ws/src/build/renwu1', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'HTTPS_PROXY': 'http://127.0.0.1:7897/', 'no_proxy': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'LANGUAGE': 'zh_CN:zh:en_US:en', 'USER': 'abctfd', 'LC_TIME': 'zh_CN.UTF-8', 'all_proxy': 'socks://127.0.0.1:7897/', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/abctfd', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/abctfd', 'TERM_PROGRAM_VERSION': '1.106.3', 'DESKTOP_SESSION': 'ubuntu', 'NO_PROXY': 'localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,172.29.0.0/16,::1', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'zh_CN.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '2752', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'https_proxy': 'http://127.0.0.1:7897/', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'abctfd', 'ALL_PROXY': 'socks://127.0.0.1:7897/', 'http_proxy': 'http://127.0.0.1:7897/', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': ':/usr/local/lib/pkgconfig:/usr/local/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'abctfd', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/home/abctfd/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/abctfd-Legion-R9000P-ADR10:@/tmp/.ICE-unix/2155,unix/abctfd-Legion-R9000P-ADR10:/tmp/.ICE-unix/2155', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8f0eea02_7fb6_4dfa_b4a4_5f6a22b1b581', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-4fbb32a1ce.sock', 'GNOME_TERMINAL_SERVICE': ':1.237', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/abctfd/anaconda3/bin/python', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/abctfd/r2_ws/src/build/renwu1', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/abctfd/anaconda3/bin/conda', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'HTTP_PROXY': 'http://127.0.0.1:7897/', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[3.344411] (renwu1) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.344569] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/ament_index/resource_index/rosidl_interfaces/renwu1\n'}
+[3.344730] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/msg/Num.json\n'}
+[3.344826] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.344918] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.345019] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.345068] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__functions.h\n'}
+[3.345149] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__description.c\n'}
+[3.345221] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__type_support.c\n'}
+[3.345294] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__type_support.h\n'}
+[3.345367] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__functions.c\n'}
+[3.345429] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__struct.h\n'}
+[3.345513] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.345588] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/num.h\n'}
+[3.345676] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/library_path.sh\n'}
+[3.345765] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/library_path.dsv\n'}
+[3.345891] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_generator_c.so\n'}
+[3.346175] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_generator_c.so" to ""\n'}
+[3.346267] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.346315] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.346361] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.346443] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.346508] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__rosidl_typesupport_fastrtps_c.h\n'}
+[3.346586] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_fastrtps_c.so\n'}
+[3.346933] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.346984] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.347035] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.347102] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/num.hpp\n'}
+[3.347187] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.347310] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__type_support.hpp\n'}
+[3.347358] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__builder.hpp\n'}
+[3.347407] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__traits.hpp\n'}
+[3.347453] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__struct.hpp\n'}
+[3.347517] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.347624] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.347673] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.347725] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.347771] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.347818] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/dds_fastrtps\n'}
+[3.347865] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.347940] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.348028] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.348078] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.348125] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.348213] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.348259] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__type_support.c\n'}
+[3.348306] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__rosidl_typesupport_introspection_c.h\n'}
+[3.348359] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.348432] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_introspection_c.so\n'}
+[3.348542] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.348620] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_c.so\n'}
+[3.348810] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_c.so" to ""\n'}
+[3.348897] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1\n'}
+[3.348948] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg\n'}
+[3.348997] (renwu1) StdoutLine: {'line': b'-- Up-to-date: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail\n'}
+[3.349076] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.349125] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/include/renwu1/renwu1/msg/detail/num__type_support.cpp\n'}
+[3.349198] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_introspection_cpp.so\n'}
+[3.349354] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.349428] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_cpp.so\n'}
+[3.349672] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_typesupport_cpp.so" to ""\n'}
+[3.349740] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/pythonpath.sh\n'}
+[3.349818] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/pythonpath.dsv\n'}
+[3.349905] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info\n'}
+[3.349990] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[3.350070] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[3.350145] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[3.350222] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[3.350312] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1\n'}
+[3.350383] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_c.so\n'}
+[3.350458] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg\n'}
+[3.350607] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg/_num_s.c\n'}
+[3.350670] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg/_num.py\n'}
+[3.350760] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg/__init__.py\n'}
+[3.350814] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_introspection_c.so\n'}
+[3.350890] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/_renwu1_s.ep.rosidl_typesupport_c.c\n'}
+[3.350968] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/_renwu1_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.351045] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.351120] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/__init__.py\n'}
+[3.351198] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/_renwu1_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.374149] (renwu1) StdoutLine: {'line': b"Listing '/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1'...\n"}
+[3.374234] (renwu1) StdoutLine: {'line': b"Compiling '/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/__init__.py'...\n"}
+[3.374294] (renwu1) StdoutLine: {'line': b"Listing '/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg'...\n"}
+[3.374354] (renwu1) StdoutLine: {'line': b"Compiling '/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg/__init__.py'...\n"}
+[3.374404] (renwu1) StdoutLine: {'line': b"Compiling '/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/msg/_num.py'...\n"}
+[3.377317] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_fastrtps_c.so\n'}
+[3.377568] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.377711] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_introspection_c.so\n'}
+[3.377941] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.378061] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_c.so\n'}
+[3.378288] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/python3.12/site-packages/renwu1/renwu1_s__rosidl_typesupport_c.so" to ""\n'}
+[3.378372] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_generator_py.so\n'}
+[3.378598] (renwu1) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/abctfd/r2_ws/src/install/renwu1/lib/librenwu1__rosidl_generator_py.so" to ""\n'}
+[3.378681] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/msg/Num.idl\n'}
+[3.378741] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/msg/Num.msg\n'}
+[3.378841] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/ament_index/resource_index/package_run_dependencies/renwu1\n'}
+[3.378972] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/ament_index/resource_index/parent_prefix_path/renwu1\n'}
+[3.379064] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/ament_prefix_path.sh\n'}
+[3.379149] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/ament_prefix_path.dsv\n'}
+[3.379239] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/path.sh\n'}
+[3.379323] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/environment/path.dsv\n'}
+[3.379410] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/local_setup.bash\n'}
+[3.379502] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/local_setup.sh\n'}
+[3.379593] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/local_setup.zsh\n'}
+[3.379677] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/local_setup.dsv\n'}
+[3.379762] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/package.dsv\n'}
+[3.379887] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/ament_index/resource_index/packages/renwu1\n'}
+[3.380009] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_generator_cExport.cmake\n'}
+[3.380104] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.380202] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.380300] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.380396] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_generator_cppExport.cmake\n'}
+[3.380510] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.380605] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.380700] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.380793] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.380888] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_cExport.cmake\n'}
+[3.380982] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.381077] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.381169] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.381266] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_cppExport.cmake\n'}
+[3.381366] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.381470] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_generator_pyExport.cmake\n'}
+[3.381565] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/export_renwu1__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.381661] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/rosidl_cmake-extras.cmake\n'}
+[3.381749] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.381834] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.381927] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.382016] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.382104] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.382195] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.382282] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1Config.cmake\n'}
+[3.382358] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/cmake/renwu1Config-version.cmake\n'}
+[3.382444] (renwu1) StdoutLine: {'line': b'-- Installing: /home/abctfd/r2_ws/src/install/renwu1/share/renwu1/package.xml\n'}
+[3.384227] (renwu1) CommandEnded: {'returncode': 0}
+[3.395528] (renwu1) JobEnded: {'identifier': 'renwu1', 'rc': 0}
+[3.396009] (-) EventReactorShutdown: {}

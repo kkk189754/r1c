@@ -1,0 +1,83 @@
+[0.008s] Invoking command in '/home/abctfd/r2_ws/build/renwu1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r2_ws/src/renwu1 -DCMAKE_INSTALL_PREFIX=/home/abctfd/r2_ws/install/renwu1
+[0.056s] -- The C compiler identification is GNU 13.3.0
+[0.105s] -- The CXX compiler identification is GNU 13.3.0
+[0.120s] -- Detecting C compiler ABI info
+[0.198s] -- Detecting C compiler ABI info - done
+[0.205s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.205s] -- Detecting C compile features
+[0.206s] -- Detecting C compile features - done
+[0.214s] -- Detecting CXX compiler ABI info
+[0.300s] -- Detecting CXX compiler ABI info - done
+[0.307s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.307s] -- Detecting CXX compile features
+[0.308s] -- Detecting CXX compile features - done
+[0.310s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.433s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.495s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.519s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.527s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.536s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.546s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.591s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.593s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.651s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.664s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.680s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.724s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.732s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[1.093s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.542s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.720s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.722s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[1.811s] -- Found PythonExtra: /usr/bin/python3  
+[2.088s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.110s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.122s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.123s] -- Configured cppcheck include dirs: 
+[2.123s] -- Configured cppcheck exclude dirs and/or files: 
+[2.123s] -- Added test 'lint_cmake' to check CMake code style
+[2.124s] -- Added test 'uncrustify' to check C / C++ code style
+[2.124s] -- Configured uncrustify additional arguments: 
+[2.124s] -- Added test 'xmllint' to check XML markup files
+[2.126s] -- Configuring done (2.1s)
+[2.150s] -- Generating done (0.0s)
+[2.157s] -- Build files have been written to: /home/abctfd/r2_ws/build/renwu1
+[2.165s] Invoked command in '/home/abctfd/r2_ws/build/renwu1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/abctfd/r2_ws/src/renwu1 -DCMAKE_INSTALL_PREFIX=/home/abctfd/r2_ws/install/renwu1
+[2.166s] Invoking command in '/home/abctfd/r2_ws/build/renwu1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/r2_ws/build/renwu1 -- -j32 -l32
+[2.202s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.202s] [  5%] [32mBuilding CXX object CMakeFiles/subscriber.dir/src/subscriber.cpp.o[0m
+[2.203s] [  7%] [32mBuilding CXX object CMakeFiles/publisher.dir/src/publisher.cpp.o[0m
+[2.208s] [  7%] Built target ament_cmake_python_copy_renwu1
+[2.305s] [  7%] Built target renwu1__rosidl_generator_type_description
+[2.313s] [ 10%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.320s] [ 13%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.327s] running egg_info
+[2.327s] creating renwu1.egg-info
+[2.336s] writing renwu1.egg-info/PKG-INFO
+[2.336s] writing dependency_links to renwu1.egg-info/dependency_links.txt
+[2.336s] writing top-level names to renwu1.egg-info/top_level.txt
+[2.337s] writing manifest file 'renwu1.egg-info/SOURCES.txt'
+[2.364s] reading manifest file 'renwu1.egg-info/SOURCES.txt'
+[2.364s] writing manifest file 'renwu1.egg-info/SOURCES.txt'
+[2.372s] [01m[K/home/abctfd/r2_ws/src/renwu1/src/subscriber.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Krenwu1/msg/num.hpp: 没有那个文件或目录
+[2.372s]     4 | #include [01;31m[K"renwu1/msg/num.hpp"[m[K//自定义消息的头文件
+[2.372s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.372s] compilation terminated.
+[2.375s] [01m[K/home/abctfd/r2_ws/src/renwu1/src/publisher.cpp:5:10:[m[K [01;31m[Kfatal error: [m[Krenwu1/msg/num.hpp: 没有那个文件或目录
+[2.375s]     5 | #include [01;31m[K"renwu1/msg/num.hpp"[m[K//自定义消息的头文件
+[2.375s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[2.375s] compilation terminated.
+[2.375s] gmake[2]: *** [CMakeFiles/subscriber.dir/build.make:76：CMakeFiles/subscriber.dir/src/subscriber.cpp.o] 错误 1
+[2.375s] gmake[1]: *** [CMakeFiles/Makefile2:651：CMakeFiles/subscriber.dir/all] 错误 2
+[2.375s] gmake[1]: *** 正在等待未完成的任务....
+[2.378s] gmake[2]: *** [CMakeFiles/publisher.dir/build.make:76：CMakeFiles/publisher.dir/src/publisher.cpp.o] 错误 1
+[2.378s] gmake[1]: *** [CMakeFiles/Makefile2:625：CMakeFiles/publisher.dir/all] 错误 2
+[2.383s] [ 13%] Built target ament_cmake_python_build_renwu1_egg
+[2.446s] [ 13%] Built target renwu1__cpp
+[2.456s] [ 18%] [32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__description.c.o[0m
+[2.456s] [ 18%] [32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__functions.c.o[0m
+[2.457s] [ 21%] [32mBuilding C object CMakeFiles/renwu1__rosidl_generator_c.dir/rosidl_generator_c/renwu1/msg/detail/num__type_support.c.o[0m
+[2.486s] [ 23%] [32m[1mLinking C shared library librenwu1__rosidl_generator_c.so[0m
+[2.509s] [ 23%] Built target renwu1__rosidl_generator_c
+[2.510s] gmake: *** [Makefile:146：all] 错误 2
+[2.512s] Invoked command in '/home/abctfd/r2_ws/build/renwu1' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/abctfd/r2_ws/build/renwu1 -- -j32 -l32

@@ -1,0 +1,7 @@
+{
+  "package_name": "renwu1",
+  "output_dir": "/home/abctfd/r2_ws/build/renwu1/rosidl_generator_type_description/renwu1",
+  "idl_tuples": [
+    "/home/abctfd/r2_ws/build/renwu1/rosidl_adapter/renwu1:msg/Num.idl"
+  ]
+}

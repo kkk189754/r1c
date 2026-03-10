@@ -1,0 +1,4 @@
+source;share/renwu1/local_setup.bash
+source;share/renwu1/local_setup.dsv
+source;share/renwu1/local_setup.sh
+source;share/renwu1/local_setup.zsh

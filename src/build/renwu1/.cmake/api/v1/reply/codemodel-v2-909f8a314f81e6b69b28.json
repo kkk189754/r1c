@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-60fc7b51356189fab716.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "renwu1__py",
+					"jsonFile" : "directory-renwu1__py-79a9ebc3fb07fb2fe3ca.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/abctfd/r2_ws/src/build/renwu1/renwu1__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "renwu1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_renwu1_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_renwu1_egg-7cf024f03a4071a53a56.json",
+					"name" : "ament_cmake_python_build_renwu1_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_renwu1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_renwu1-96f42ee5a1e4464d574d.json",
+					"name" : "ament_cmake_python_copy_renwu1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1-46e41c701d9f210d8af4.json",
+					"name" : "renwu1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__cpp-0a8afac9e00ab0a1aff2.json",
+					"name" : "renwu1__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "renwu1__py::@7d4c8cb12e590aadc36f",
+					"jsonFile" : "target-renwu1__py-d047831db78e91eea3db.json",
+					"name" : "renwu1__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_generator_c-11f2ffcfe7d7976a74c4.json",
+					"name" : "renwu1__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_generator_py-401341410cafff5eb35b.json",
+					"name" : "renwu1__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_generator_type_description-92f407ded97101f07c5d.json",
+					"name" : "renwu1__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_c-a2411fc21c5707ad03eb.json",
+					"name" : "renwu1__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_cpp-0690071e7a33b53a4d75.json",
+					"name" : "renwu1__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_fastrtps_c-f8df8fa9a9ca04aebb07.json",
+					"name" : "renwu1__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_fastrtps_cpp-e54308d9a7f9d815a61e.json",
+					"name" : "renwu1__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_introspection_c-a08d05abaa4dbcd4aae9.json",
+					"name" : "renwu1__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1__rosidl_typesupport_introspection_cpp-6a6880450c4df099883f.json",
+					"name" : "renwu1__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1_s__rosidl_typesupport_c-56c00ef0ff18284cd285.json",
+					"name" : "renwu1_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1_s__rosidl_typesupport_fastrtps_c-9c91213d1014f418d0ed.json",
+					"name" : "renwu1_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1_s__rosidl_typesupport_introspection_c-c3c99d5790c8237fc431.json",
+					"name" : "renwu1_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "renwu1_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-renwu1_uninstall-501b01f1d8a9c999cd47.json",
+					"name" : "renwu1_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-fbe8df450246f4c6ecc4.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/abctfd/r2_ws/src/build/renwu1",
+		"source" : "/home/abctfd/r2_ws/src/renwu1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
